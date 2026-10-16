@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --olive: 87 88 52;
+        --olive-hover: 68 69 40;
+        --olive-light: 107 108 66;
+        --sandgold: 240 217 158;
+        --sandgold-subtle: 251 245 230;
+        --sandgold-border: 229 205 142;
+        --ink: 28 29 26;
+        --muted-ink: 82 84 77;
+        --background: 0 0% 100%;
+        --foreground: 60 4% 11%;
+        --card: 0 0% 100%;
+        --card-foreground: 60 4% 11%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 60 4% 11%;
+        --primary: 60 26% 27%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 45 74% 96%;
+        --secondary-foreground: 60 26% 27%;
+        --muted: 45 30% 96%;
+        --muted-foreground: 75 3% 35%;
+        --accent: 45 74% 96%;
+        --accent-foreground: 60 26% 27%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 60 12% 90%;
+        --input: 60 12% 85%;
+        --ring: 60 26% 27%;
+        --radius: 0.75rem;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+    body {
+        @apply bg-white text-[#1C1D1A];
+        font-family: "Lato", sans-serif;
+        font-size: 1rem;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    @media (min-width: 1024px) {
+        body {
+            font-size: 1.125rem;
+        }
+    }
+    ::selection {
+        background-color: rgb(var(--sandgold) / 0.55);
+        color: #1c1d1a;
+    }
+    :focus-visible {
+        outline: 2px solid #575834;
+        outline-offset: 3px;
+        border-radius: 2px;
+    }
+}
+
+@layer base {
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+
+    [data-debug-wrapper="true"] > * {
+        margin-left: inherit;
+        margin-right: inherit;
+        margin-top: inherit;
+        margin-bottom: inherit;
+        padding-left: inherit;
+        padding-right: inherit;
+        padding-top: inherit;
+        padding-bottom: inherit;
+        column-gap: inherit;
+        row-gap: inherit;
+        gap: inherit;
+        border-left-width: inherit;
+        border-right-width: inherit;
+        border-top-width: inherit;
+        border-bottom-width: inherit;
+        border-left-style: inherit;
+        border-right-style: inherit;
+        border-top-style: inherit;
+        border-bottom-style: inherit;
+        border-left-color: inherit;
+        border-right-color: inherit;
+        border-top-color: inherit;
+        border-bottom-color: inherit;
+    }
+}
+
+/* Editorial marquee */
+@keyframes marquee-drift {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+.marquee-track {
+    animation: marquee-drift 46s linear infinite;
+    will-change: transform;
+}
+.marquee-track:hover {
+    animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .marquee-track {
+        animation: none;
+    }
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

@@ -1,0 +1,228 @@
+{
+  "project_name": "Zahnarztpraxis Dr. Michelbach & Team - Zahnimplantate Großbettlingen",
+  "app_type": "landing_page",
+  "archetype": "ORGANIC_LUXURY_CLINICAL",
+  "theme": "light",
+  "colors": {
+    "primary": "#575834",
+    "primary_hover": "#444528",
+    "primary_light": "#6B6C42",
+    "accent_sandgold": "#F0D99E",
+    "accent_sandgold_subtle": "#FBF5E6",
+    "accent_sandgold_border": "#E5CD8E",
+    "background_main": "#FFFFFF",
+    "background_subtle": "#FAFA7",
+    "background_card": "#FDFCF7",
+    "text_dark": "#1C1D1A",
+    "text_muted": "#52544D",
+    "footer_bg": "#575834",
+    "footer_text": "#FFFFFF",
+    "footer_muted": "#D2D3C4",
+    "border_subtle": "rgba(87, 88, 52, 0.12)",
+    "border_sandgold": "#F0D99E"
+  },
+  "forbidden_colors": [
+    "#1B93A4",
+    "#008080",
+    "#7351B7",
+    "metallic_gold_gradients",
+    "neon_colors"
+  ],
+  "typography": {
+    "font_family": "Lato, sans-serif",
+    "font_sources": [
+      "https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,600;0,700;0,900;1,300;1,400&display=swap"
+    ],
+    "heading_styles": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-light text-[#575834] tracking-tight leading-[1.15]",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-semibold text-[#575834] tracking-tight leading-snug",
+      "h3": "text-xl sm:text-2xl font-semibold text-[#575834] leading-snug",
+      "h4": "text-lg sm:text-xl font-bold text-[#1C1D1A]",
+      "overline": "text-xs uppercase tracking-[0.2em] font-bold text-[#575834]"
+    },
+    "body_styles": {
+      "large": "text-lg text-[#52544D] leading-relaxed font-light",
+      "base": "text-base text-[#1C1D1A] leading-relaxed font-normal",
+      "small": "text-sm text-[#52544D] leading-normal"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous organic spacing, editorial asymmetry, non-monotonous cardless grids, light subtle borders, wide margins",
+    "container_padding": "px-4 sm:px-8 lg:px-16 max-w-7xl mx-auto",
+    "section_spacing": "py-20 lg:py-32",
+    "header_height": "h-20 sm:h-24",
+    "grid_modes": {
+      "editorial_asymmetric": "grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center",
+      "three_column_cards": "grid grid-cols-1 md:grid-cols-3 gap-8",
+      "two_column_split": "grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center"
+    }
+  },
+  "provided_assets": {
+    "header_logo_wordmark": {
+      "url": "https://customer-assets-0z36b82j.emergentagent.net/job_7d42be1c-d67c-41be-aaaa-d8bde8d43ae9/artifacts/260919ab1103560c_LogoDrMichelbach.webp",
+      "alt": "Wortmarke Zahnarztpraxis Dr. Michelbach & Team",
+      "usage": "Header Navigation (left side) on white background"
+    },
+    "footer_signet_light": {
+      "url": "https://customer-assets-0z36b82j.emergentagent.net/job_7d42be1c-d67c-41be-aaaa-d8bde8d43ae9/artifacts/66444551c654dab1_SignetDrMichelbachFarbe.jpg",
+      "alt": "Sandgoldenes Signet Dr. Michelbach",
+      "usage": "Footer brand anchor on deep olive green #575834"
+    },
+    "dr_michelbach_portrait": {
+      "url": "https://customer-assets-0z36b82j.emergentagent.net/job_7d42be1c-d67c-41be-aaaa-d8bde8d43ae9/artifacts/f65713ed6195167e_1Y0A2179.webp",
+      "alt": "Dr. Michelbach in grünem Poloshirt in der Praxis",
+      "usage": "Hero editorial image overlay & personal greeting section"
+    },
+    "team_photo_sepia": {
+      "url": "https://customer-assets-0z36b82j.emergentagent.net/job_7d42be1c-d67c-41be-aaaa-d8bde8d43ae9/artifacts/0aff2833c10b234a_Team.webp",
+      "alt": "Team der Zahnarztpraxis Dr. Michelbach",
+      "usage": "Praxis & Philosophie section, showing human warmth and team competence"
+    }
+  },
+  "additional_media": [
+    {
+      "url": "https://images.pexels.com/photos/6501859/pexels-photo-6501859.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "3D-DVT Röntgendiagnostik für Implantologie",
+      "usage": "Digitale Planung Section (3D Bildgebung)"
+    },
+    {
+      "url": "https://images.pexels.com/photos/6812432/pexels-photo-6812432.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Intraoralscanner und digitales Praxislabor",
+      "usage": "Präzisions-Zahntechnik Section"
+    }
+  ],
+  "motion_and_interactions": {
+    "libraries": [
+      "framer-motion",
+      "lenis"
+    ],
+    "hero_reveal": "Kinetic text mask reveal on load with staggered line animations",
+    "marquee": "Slow editorial ribbon marquee using react-fast-marquee or framer-motion with subtle sandgold dividers",
+    "scroll_reveal": "Framer motion fade-up with spring ease (stiffness 100, damping 20), staggered list entrance",
+    "parallax": "Subtle Y-offset movement on hero background image composition and doctor portrait card",
+    "accessibility_motion": "Support prefers-reduced-motion using useReducedMotion hook to simplify or disable dynamic transitions"
+  },
+  "sections_breakdown": [
+    {
+      "id": "header",
+      "component": "HeaderNav",
+      "description": "Sticky header with backdrop blur bg-white/90 border-b border-[#575834]/10. Left: Logo Wortmarke. Center: Links (Behandlungen, Für Sie, Unsere Praxis, Ratgeber, Kontakt). Right: CTA Button 'Beratung anfragen' in solid Olive Green with white text."
+    },
+    {
+      "id": "breadcrumb",
+      "component": "BreadcrumbNav",
+      "description": "Clean breadcrumb: Startseite → Behandlungen → Zahnimplantate in Großbettlingen"
+    },
+    {
+      "id": "hero",
+      "component": "HeroSection",
+      "description": "Location line: 'Großbettlingen • Praxisübernahme Januar 2027'. H1: 'Zahnimplantate in Großbettlingen'. Leitgedanke editorial paragraph. CTAs: Primary 'Implantatberatung anfragen' (solid olive button), Secondary 'Behandlung kennenlernen' (ghost olive outline). Text-image composition featuring Dr. Michelbach portrait with sandgold accent framing."
+    },
+    {
+      "id": "marquee_ribbon",
+      "component": "EditorialMarquee",
+      "description": "Slow moving editorial ribbon bar with sandgold accent lines: 'Dr. Michelbach & Team • Zahnimplantate • Praxisübernahme Jan 2027 • Schonend & Präzise • Großbettlingen • 3D-Diagnostik • Eigenes Praxislabor'"
+    },
+    {
+      "id": "what_is_implant",
+      "component": "ImplantExplanation",
+      "description": "Editorial 2-column breakdown explaining what a dental implant is: biocompatible titanium/ceramic root, abutment, crown. Emphasizes natural feeling, bone protection, and aesthetic perfection."
+    },
+    {
+      "id": "treatment_situations",
+      "component": "SupplySituations",
+      "description": "3 Situations: 1. Einzelner Zahn (Single Tooth), 2. Mehrere Zähne (Multiple Teeth), 3. Ganzer Kiefer (Full Arch / All-on-6 concept). Clean cardless presentation with sandgold numbers and subtle borders."
+    },
+    {
+      "id": "individual_planning",
+      "component": "FourStepPlanning",
+      "description": "Individuelle Planung in 4 Schritten: 1. Erstberatung & 3D-Scan, 2. Digitale Behandlungsplanung, 3. Schonende Implantation, 4. Definitive Versorgung & Nachsorge."
+    },
+    {
+      "id": "bone_grafting",
+      "component": "BoneAugmentation",
+      "description": "Knochenaufbau mit Eigenblut (PRF / Choukroun PRF Verfahren) – Körpereigene Heilungsfaktoren für schnellen, schonenden Gewebeaufbau ohne Fremdstoffe."
+    },
+    {
+      "id": "digital_tech",
+      "component": "DigitalTechnology",
+      "description": "Digitale Planung und Zahntechnik: 3D-Bildgebung (DVT), Intraoralscanner (abformfrei), eigenes Praxislabor für höchste schwäbische Qualitätsstandards."
+    },
+    {
+      "id": "treatment_timeline",
+      "component": "TreatmentTimeline",
+      "description": "Interactive step-by-step timeline showing realistic treatment duration from initial consultation to healthy, permanent smile."
+    },
+    {
+      "id": "costs_consultation",
+      "component": "CostsAndConsultation",
+      "description": "Transparent cost breakdown explanation, insurance coverage guide, financing options, and patient-first consultation promise."
+    },
+    {
+      "id": "faq",
+      "component": "FaqAccordion",
+      "description": "FAQ Accordion with 6 essential questions (Pain management, Lifespan, Bone requirements, Duration, All-on-6 eligibility, Jan 2027 appointment booking). Full keyboard accessibility with aria attributes."
+    },
+    {
+      "id": "testimonials",
+      "component": "PatientReviews",
+      "description": "3 authentic patient stories with 5-star ratings, quote marks, patient initials/cities, highlighting calm treatment experience and natural results."
+    },
+    {
+      "id": "contact_preview",
+      "component": "ContactArea",
+      "description": "Contact area with clear preview notice: 'Praxisübernahme ab Januar 2027 – Ersttermine & Implantatberatungen bereits jetzt reservierbar'. Contact form / Quick inquiry + address in Großbettlingen, phone, email."
+    },
+    {
+      "id": "footer",
+      "component": "Footer",
+      "description": "Generous olive green (#575834) footer with sandgold signet logo on left, 4 link columns (Behandlungen, Für Sie, Praxis, Rechtliches), address in 72663 Großbettlingen, copyright, and subtle sandgold divider line."
+    }
+  ],
+  "testing_attributes": {
+    "data_testid_rules": "All interactive buttons, inputs, links, tabs, and major section containers must have semantic kebab-case data-testid attributes.",
+    "key_test_ids": [
+      "header-logo",
+      "nav-behandlungen",
+      "nav-fuer-sie",
+      "nav-unsere-praxis",
+      "nav-ratgeber",
+      "nav-kontakt",
+      "cta-header-beratung",
+      "hero-title",
+      "hero-cta-primary",
+      "hero-cta-secondary",
+      "treatment-situation-single",
+      "treatment-situation-multiple",
+      "treatment-situation-full-arch",
+      "planning-step-1",
+      "planning-step-2",
+      "planning-step-3",
+      "planning-step-4",
+      "faq-accordion",
+      "faq-item-0",
+      "faq-item-1",
+      "faq-item-2",
+      "faq-item-3",
+      "faq-item-4",
+      "faq-item-5",
+      "contact-form-name",
+      "contact-form-email",
+      "contact-form-phone",
+      "contact-form-message",
+      "contact-form-submit",
+      "footer-logo-signet",
+      "footer-link-impressum",
+      "footer-link-datenschutz"
+    ]
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "Use Lato font family strictly across all components (Light 300 for elegant H1, Regular 400 for body, Semibold 600 for H2/subheadings, Bold 700 for labels).",
+    "Never use Petrol, Teal, or sharp metallic gradients. Primary color is strictly Olive Green #575834, accent is Sandgold #F0D99E.",
+    "Preserve all provided logo and photo URLs exactly as specified in provided_assets.",
+    "Do not invent fake stock people photos. Only use Dr. Michelbach portrait, Team sepia photo, and clinical technology photos.",
+    "Ensure all interactive elements have data-testid attributes.",
+    "Implement Lenis smooth scrolling for luxury editorial feel.",
+    "Check prefers-reduced-motion for framer-motion animations."
+  ]
+}
