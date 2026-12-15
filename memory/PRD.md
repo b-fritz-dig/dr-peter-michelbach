@@ -22,10 +22,12 @@ Hochwertige, vollständig ausgearbeitete Beispielseite zum Thema „Zahnimplanta
 - 15.12.2026: All-on-6-Behandlungsseite unter /all-on-6 (eigener Hero mit Mask-Reveal, Konzept-Erklärung mit beschrifteter SVG-Illustration, Eignungs-Situationen, beispielhafter Ablauf, eigenes FAQ, geteilte Abschnitte Kosten/Patientenstimmen/Kontakt, eigener Seitentitel „All-on-6 Großbettlingen | Dr. Michelbach & Team“)
 - 15.12.2026: React-Router eingeführt (/, /all-on-6) mit seitenübergreifender Ankernavigation (Header, Footer, Querverweise); bisherige All-on-6-Vorschau-Links auf der Implantologie-Seite führen jetzt auf die echte Seite
 - Verifiziert: Beide Seiten Desktop/Mobile, FAQ-Interaktion, Querverweise in beide Richtungen, seitenübergreifende Sprungziele (#versorgung, #knochenaufbau)
+- 15.12.2026: Seite „Hochwertiger Zahnersatz“ unter /hochwertiger-zahnersatz (Hero mit Mask-Reveal, Qualitätsmerkmale, Arten Krone/Brücke/Prothese mit Querverweisen, Praxislabor-Abschnitt mit Teamfoto, 5-Schritte-Ablauf, eigenes FAQ, eigener Seitentitel); Footer-Link aktiviert; verifiziert Desktop/Mobile inkl. FAQ und Cross-Links
+- 15.12.2026: Seite „Professionelle Zahnreinigung“ unter /professionelle-zahnreinigung (Hero mit Mask-Reveal, PZR-Erklärung, drei Gründe mit Querverweisen zu Implantologie/Zahnersatz, 5-Schritte-Ablauf, eigenes FAQ, eigener Seitentitel); Footer-Link aktiviert
 
 ## Backlog
 - P0: Fachliche Prüfung der medizinischen Aussagen (v. a. Knochenaufbau mit Eigenblut, All-on-6) durch Dr. Michelbach vor Veröffentlichung
 - P0: Echte Kontaktdaten, Adresse, Öffnungszeiten, Impressum/Datenschutz nach Praxisübernahme
-- P1: Weitere Behandlungsseiten (PZR, Hochwertiger Zahnersatz, Zahnerhalt & Zahnfüllungen, Aligner), Startseite
+- P1: Weitere Behandlungsseiten (Zahnerhalt & Zahnfüllungen, Aligner), Startseite
 - P1: Ratgeber-Bereich, „Für Sie“-Seiten (Kinder & Familien, Angstpatienten)
 - P2: Original-Logo als SVG/PNG mit Transparenz einsetzen (Austausch vorbereitet), Terminbuchung nach Eröffnung
