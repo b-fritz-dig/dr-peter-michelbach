@@ -24,10 +24,11 @@ Hochwertige, vollständig ausgearbeitete Beispielseite zum Thema „Zahnimplanta
 - Verifiziert: Beide Seiten Desktop/Mobile, FAQ-Interaktion, Querverweise in beide Richtungen, seitenübergreifende Sprungziele (#versorgung, #knochenaufbau)
 - 15.12.2026: Seite „Hochwertiger Zahnersatz“ unter /hochwertiger-zahnersatz (Hero mit Mask-Reveal, Qualitätsmerkmale, Arten Krone/Brücke/Prothese mit Querverweisen, Praxislabor-Abschnitt mit Teamfoto, 5-Schritte-Ablauf, eigenes FAQ, eigener Seitentitel); Footer-Link aktiviert; verifiziert Desktop/Mobile inkl. FAQ und Cross-Links
 - 15.12.2026: Seite „Professionelle Zahnreinigung“ unter /professionelle-zahnreinigung (Hero mit Mask-Reveal, PZR-Erklärung, drei Gründe mit Querverweisen zu Implantologie/Zahnersatz, 5-Schritte-Ablauf, eigenes FAQ, eigener Seitentitel); Footer-Link aktiviert
+- 15.12.2026: Seite „Zahnerhalt & Zahnfüllungen“ unter /zahnerhalt-zahnfuellungen (Hero mit Mask-Reveal und Portrait, drei Grundsätze des Zahnerhalts, drei Themenfelder mit Querverweisen zu Zahnersatz/Implantologie/PZR, 5-Schritte-Ablauf Füllungsbehandlung, eigenes FAQ, eigener Seitentitel); Footer-Link aktiviert
 
 ## Backlog
 - P0: Fachliche Prüfung der medizinischen Aussagen (v. a. Knochenaufbau mit Eigenblut, All-on-6) durch Dr. Michelbach vor Veröffentlichung
 - P0: Echte Kontaktdaten, Adresse, Öffnungszeiten, Impressum/Datenschutz nach Praxisübernahme
-- P1: Weitere Behandlungsseiten (Zahnerhalt & Zahnfüllungen, Aligner), Startseite
+- P1: Behandlungsseite Aligner, Startseite
 - P1: Ratgeber-Bereich, „Für Sie“-Seiten (Kinder & Familien, Angstpatienten)
 - P2: Original-Logo als SVG/PNG mit Transparenz einsetzen (Austausch vorbereitet), Terminbuchung nach Eröffnung
