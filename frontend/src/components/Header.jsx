@@ -9,7 +9,7 @@ const LOGO_URL =
 export const NAV_ITEMS = [
     { label: "Behandlungen", target: "versorgung", testid: "nav-behandlungen" },
     { label: "Für Sie", to: "/angstpatienten", testid: "nav-fuer-sie" },
-    { label: "Unsere Praxis", target: "praxis", testid: "nav-unsere-praxis" },
+    { label: "Unsere Praxis", to: "/praxis-team", testid: "nav-unsere-praxis" },
     { label: "Ratgeber", target: "faq", testid: "nav-ratgeber" },
     { label: "Kontakt", target: "kontakt", testid: "nav-kontakt" },
 ];

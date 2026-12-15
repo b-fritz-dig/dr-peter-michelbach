@@ -23,9 +23,9 @@ const COLUMNS = [
     {
         title: "Unsere Praxis",
         links: [
-            { label: "Dr. Michelbach & Team" },
-            { label: "Praxislabor & Partnerlabore" },
-            { label: "Digitale Zahnmedizin" },
+            { label: "Dr. Michelbach & Team", to: "/praxis-team" },
+            { label: "Praxislabor & Partnerlabore", to: "/praxislabor" },
+            { label: "Digitale Zahnmedizin", to: "/digitale-zahnmedizin" },
         ],
     },
     {

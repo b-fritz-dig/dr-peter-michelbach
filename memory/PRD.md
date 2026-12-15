@@ -29,10 +29,11 @@ Hochwertige, vollständig ausgearbeitete Beispielseite zum Thema „Zahnimplanta
 - 15.12.2026: „Für Sie“-Seite „Angstpatienten“ unter /angstpatienten (Hero mit Teamfoto, drei Grundsätze, drei Bausteine, hervorgehobene Patientenstimme Andreas Krauß als „Auszug“ mit 5 Sternen, 5-Schritte-Weg, eigenes FAQ, eigener Seitentitel); Header-Navigation „Für Sie“ und Footer-Link führen jetzt auf die echte Seite
 - 15.12.2026: Seite „Kinder & Familien“ unter /kinder-familien (Hero mit Teamfoto, drei Grundsätze, drei Begleitungsfelder mit Querverweisen zu PZR/Angstpatienten, 5-Schritte-Ablauf erster Besuch, eigenes FAQ mit Querverweisen, eigener Seitentitel); Footer-Link aktiviert – Bereich „Für Sie“ vollständig
 - 15.12.2026: Geteilter Kosten-Abschnitt von „Implantatversorgung“ auf behandlungsneutralen Text verallgemeinert (gilt jetzt auf allen Seiten korrekt)
+- 15.12.2026: Drei Praxis-Seiten ergänzt: „Dr. Michelbach & Team“ (/praxis-team: Werte, Team, Januar-2027-Banner, Patientenstimmen), „Praxislabor & Partnerlabore“ (/praxislabor: drei Vorteile, Anwendungsfelder mit Querverweisen, FAQ) und „Digitale Zahnmedizin“ (/digitale-zahnmedizin: 3D-Bildgebung/Scanner/Planung ehrlich eingeordnet, FAQ ohne Technik-Versprechen); Footer-Spalte „Unsere Praxis“ und Header-Navigation führen jetzt auf echte Seiten
 
 ## Backlog
 - P0: Fachliche Prüfung der medizinischen Aussagen (v. a. Knochenaufbau mit Eigenblut, All-on-6) durch Dr. Michelbach vor Veröffentlichung
 - P0: Echte Kontaktdaten, Adresse, Öffnungszeiten, Impressum/Datenschutz nach Praxisübernahme
 - P1: Startseite
-- P1: Ratgeber-Bereich, Praxis-Seiten (Team, Praxislabor, Digitale Zahnmedizin)
+- P1: Ratgeber-Bereich (Übersicht + Artikel)
 - P2: Original-Logo als SVG/PNG mit Transparenz einsetzen (Austausch vorbereitet), Terminbuchung nach Eröffnung
