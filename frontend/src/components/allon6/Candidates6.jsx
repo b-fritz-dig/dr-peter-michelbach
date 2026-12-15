@@ -81,7 +81,7 @@ export const Candidates6 = () => {
                         </p>
                         <button
                             data-testid="link-implantologie-knochenaufbau"
-                            onClick={() => navigate("/#knochenaufbau")}
+                            onClick={() => navigate("/zahnimplantate#knochenaufbau")}
                             className="shrink-0 inline-flex items-center gap-2 text-[#575834] font-semibold border-b-2 border-[#F0D99E] pb-0.5 hover:border-[#575834] transition-colors duration-300"
                         >
                             Mehr zum Knochenaufbau

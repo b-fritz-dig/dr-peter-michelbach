@@ -21,7 +21,7 @@ const TYPES = [
         title: "Prothesen und implantatgetragener Zahnersatz",
         text: "Fehlen mehrere oder alle Zähne, kommen herausnehmbare Prothesen oder festsitzender Zahnersatz auf Implantaten infrage. Welche Lösung passt, besprechen wir anhand Ihrer Ausgangssituation.",
         links: [
-            { label: "Mehr zu Zahnimplantaten", to: "/", testid: "linkz-implantologie" },
+            { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate", testid: "linkz-implantologie" },
             { label: "Mehr über All-on-6", to: "/all-on-6", testid: "linkz-all-on-6" },
         ],
     },

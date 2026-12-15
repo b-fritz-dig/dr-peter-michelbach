@@ -12,7 +12,7 @@ const FAQS = [
     {
         q: "Was bedeutet All-on-6 genau?",
         a: "„All-on-6“ steht für „alles auf sechs“: eine festsitzende Brücke, die einen ganzen zahnlosen Kiefer ersetzt und auf sechs Zahnimplantaten befestigt wird. Die Implantate wirken dabei wie künstliche Zahnwurzeln.",
-        link: { label: "Zur Implantologie-Übersicht", to: "/" },
+        link: { label: "Zur Implantologie-Übersicht", to: "/zahnimplantate" },
     },
     {
         q: "Bin ich für All-on-6 geeignet?",

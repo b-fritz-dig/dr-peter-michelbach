@@ -23,7 +23,7 @@ const SITUATIONS = [
         links: [
             {
                 label: "Mehr zur digitalen Planung in unserer Praxis",
-                to: "/#praxis",
+                to: "/zahnimplantate#praxis",
                 testid: "linka-digitale-planung",
             },
         ],

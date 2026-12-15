@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { ArrowUpRight, ChevronRight, Clock3 } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 import { Marquee } from "@/components/Marquee";
@@ -23,7 +23,11 @@ export default function RatgeberPage() {
                 <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 lg:px-16">
                     <nav aria-label="Brotkrumen" data-testid="breadcrumb" className="mb-10 lg:mb-14">
                         <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#52544D]">
-                            <li>Startseite</li>
+                            <li>
+                                <Link to="/" data-testid="breadcrumb-startseite" className="hover:text-[#575834] transition-colors duration-300">
+                                    Startseite
+                                </Link>
+                            </li>
                             <li aria-hidden="true">
                                 <ChevronRight className="w-3.5 h-3.5 text-[#575834]/50" />
                             </li>

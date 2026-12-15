@@ -33,7 +33,7 @@ const FAQS = [
     {
         q: "Behandeln Sie auch die Eltern und Großeltern?",
         a: "Ja, wir sind eine Praxis für die ganze Familie – von der ersten Vorsorge bis zu Zahnersatz und Implantaten. Termine für Eltern und Kinder stimmen wir gern aufeinander ab.",
-        link: { label: "Mehr zu Zahnimplantaten", to: "/" },
+        link: { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate" },
     },
 ];
 

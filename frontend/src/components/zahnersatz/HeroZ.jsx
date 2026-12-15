@@ -1,4 +1,5 @@
 import { motion, useReducedMotion } from "framer-motion";
+import { Link } from "react-router-dom";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { scrollToId } from "@/lib/scroll";
 
@@ -30,7 +31,11 @@ export const HeroZ = () => {
             <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 pt-8 sm:pt-10 pb-20 lg:pb-32">
                 <nav aria-label="Brotkrumen" data-testid="breadcrumb" className="mb-10 lg:mb-14">
                     <ol className="flex flex-wrap items-center gap-1.5 text-sm text-[#52544D]">
-                        <li>Startseite</li>
+                        <li>
+                            <Link to="/" data-testid="breadcrumb-startseite" className="hover:text-[#575834] transition-colors duration-300">
+                                Startseite
+                            </Link>
+                        </li>
                         <li aria-hidden="true">
                             <ChevronRight className="w-3.5 h-3.5 text-[#575834]/50" />
                         </li>

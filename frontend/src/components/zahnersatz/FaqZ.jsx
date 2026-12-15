@@ -32,7 +32,7 @@ const FAQS = [
     {
         q: "Was ist implantatgetragener Zahnersatz?",
         a: "Dabei wird der Zahnersatz nicht auf eigenen Zähnen, sondern auf Zahnimplantaten befestigt – künstlichen Zahnwurzeln im Kieferknochen. Das kommt zum Beispiel infrage, wenn eigene Zähne als Pfeiler fehlen.",
-        link: { label: "Mehr zu Zahnimplantaten", to: "/" },
+        link: { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate" },
     },
 ];
 

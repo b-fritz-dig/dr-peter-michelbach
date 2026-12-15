@@ -22,7 +22,7 @@ const TOPICS = [
         text: "Ob klassischer Zahnersatz oder implantatgetragene Versorgung: Unser Labor ist in die Planung von Anfang an eingebunden.",
         links: [
             { label: "Mehr zu Zahnersatz", to: "/hochwertiger-zahnersatz", testid: "linkl-zahnersatz" },
-            { label: "Mehr zu Zahnimplantaten", to: "/", testid: "linkl-implantologie" },
+            { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate", testid: "linkl-implantologie" },
         ],
     },
 ];

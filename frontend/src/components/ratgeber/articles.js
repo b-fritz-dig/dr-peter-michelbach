@@ -34,7 +34,7 @@ export const ARTICLES = [
             },
         ],
         links: [
-            { label: "Mehr zu Zahnimplantaten", to: "/" },
+            { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate" },
             { label: "Mehr über All-on-6", to: "/all-on-6" },
         ],
     },

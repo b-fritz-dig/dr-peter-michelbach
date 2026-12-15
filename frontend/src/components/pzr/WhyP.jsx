@@ -15,7 +15,7 @@ const REASONS = [
         title: "Zahnersatz und Implantate länger begleiten",
         text: "Auch Kronen, Brücken, Prothesen und Implantate profitieren von regelmäßiger professioneller Reinigung – sie gehört zur sinnvollen Nachsorge.",
         links: [
-            { label: "Mehr zu Zahnimplantaten", to: "/", testid: "linkp-implantologie" },
+            { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate", testid: "linkp-implantologie" },
             { label: "Mehr zu Zahnersatz", to: "/hochwertiger-zahnersatz", testid: "linkp-zahnersatz" },
         ],
     },

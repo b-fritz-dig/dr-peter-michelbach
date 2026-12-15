@@ -89,7 +89,8 @@ export default function DatenschutzPage() {
                 <p>
                     Unsere Website enthält Links zu Google Maps (Anfahrt). Erst wenn Sie einen solchen Link
                     anklicken, werden Sie auf die Seite des jeweiligen Anbieters weitergeleitet; dort gilt
-                    dessen Datenschutzerklärung.
+                    dessen Datenschutzerklärung. Das Hintergrundvideo auf der Startseite wird direkt von dieser
+                    Website ausgeliefert – ohne Verbindung zu Drittanbietern.
                 </p>
             </div>
 

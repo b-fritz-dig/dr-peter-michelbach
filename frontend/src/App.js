@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { Toaster } from "@/components/ui/sonner";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import StartPage from "@/pages/StartPage";
 import ImplantatePage from "@/pages/ImplantatePage";
 import AllOn6Page from "@/pages/AllOn6Page";
 import ZahnersatzPage from "@/pages/ZahnersatzPage";
@@ -68,7 +69,8 @@ function App() {
                 <Header />
                 <main>
                     <Routes>
-                        <Route path="/" element={<ImplantatePage />} />
+                        <Route path="/" element={<StartPage />} />
+                        <Route path="/zahnimplantate" element={<ImplantatePage />} />
                         <Route path="/all-on-6" element={<AllOn6Page />} />
                         <Route path="/hochwertiger-zahnersatz" element={<ZahnersatzPage />} />
                         <Route path="/professionelle-zahnreinigung" element={<PzrPage />} />

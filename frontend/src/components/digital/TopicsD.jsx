@@ -9,7 +9,7 @@ const TOPICS = [
         title: "Diagnostik und 3D-Bildgebung",
         text: "Vor Implantationen und anderen Eingriffen kann dreidimensionale Bildgebung helfen, die Situation genau zu beurteilen. Wir setzen sie ein, wenn sie für Diagnostik und Planung erforderlich ist – nicht routinemäßig.",
         links: [
-            { label: "Mehr zu Zahnimplantaten", to: "/", testid: "linkd-implantologie" },
+            { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate", testid: "linkd-implantologie" },
         ],
     },
     {

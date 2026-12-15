@@ -9,11 +9,11 @@ const LOGO_URL =
 export const NAV_ITEMS = [
     {
         label: "Behandlungen",
-        target: "versorgung",
+        to: "/zahnimplantate",
         testid: "nav-behandlungen",
         children: [
             { label: "Professionelle Zahnreinigung", to: "/professionelle-zahnreinigung" },
-            { label: "Zahnimplantate / Implantologie", to: "/" },
+            { label: "Zahnimplantate / Implantologie", to: "/zahnimplantate" },
             { label: "All-on-6", to: "/all-on-6" },
             { label: "Hochwertiger Zahnersatz", to: "/hochwertiger-zahnersatz" },
             { label: "Zahnerhalt & Zahnfüllungen", to: "/zahnerhalt-zahnfuellungen" },

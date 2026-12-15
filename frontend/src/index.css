@@ -130,3 +130,23 @@
         animation-iteration-count: 1 !important;
     }
 }
+
+
+/* YouTube background video (cover) */
+.video-bg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+.video-bg iframe {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100vw;
+    height: 56.25vw;
+    min-height: 100%;
+    min-width: 177.77vh;
+    transform: translate(-50%, -50%);
+    border: 0;
+}

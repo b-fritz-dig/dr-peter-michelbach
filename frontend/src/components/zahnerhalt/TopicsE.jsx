@@ -16,7 +16,7 @@ const TOPICS = [
         text: "Bevor ein Zahn aufgegeben wird, prüfen wir die Möglichkeiten des Erhalts gründlich. Ist ein Erhalt nicht mehr sinnvoll, beraten wir Sie ehrlich zu den Alternativen – von der Krone bis zum Implantat.",
         links: [
             { label: "Mehr zu Zahnersatz", to: "/hochwertiger-zahnersatz", testid: "linke-zahnersatz" },
-            { label: "Mehr zu Zahnimplantaten", to: "/", testid: "linke-implantologie" },
+            { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate", testid: "linke-implantologie" },
         ],
     },
     {

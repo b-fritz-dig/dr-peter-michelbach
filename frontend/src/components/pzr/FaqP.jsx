@@ -28,7 +28,7 @@ const FAQS = [
     {
         q: "Ist die PZR auch mit Zahnersatz oder Implantaten sinnvoll?",
         a: "Ja, gerade dann: Auch Kronen, Brücken, Prothesen und Implantate sammeln Beläge an. Die professionelle Reinigung ist ein sinnvoller Teil der Nachsorge.",
-        link: { label: "Mehr zu Zahnimplantaten", to: "/" },
+        link: { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate" },
     },
     {
         q: "Ab welchem Alter ist die PZR geeignet?",
