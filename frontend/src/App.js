@@ -6,6 +6,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import ImplantatePage from "@/pages/ImplantatePage";
 import AllOn6Page from "@/pages/AllOn6Page";
+import ZahnersatzPage from "@/pages/ZahnersatzPage";
 
 const ScrollManager = () => {
     const { pathname, hash } = useLocation();
@@ -57,6 +58,7 @@ function App() {
                     <Routes>
                         <Route path="/" element={<ImplantatePage />} />
                         <Route path="/all-on-6" element={<AllOn6Page />} />
+                        <Route path="/hochwertiger-zahnersatz" element={<ZahnersatzPage />} />
                     </Routes>
                 </main>
                 <Footer />
