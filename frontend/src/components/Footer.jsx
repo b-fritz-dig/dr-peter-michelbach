@@ -124,7 +124,7 @@ export const Footer = () => {
                     <div className="flex items-center gap-5">
                         <button
                             data-testid="footer-link-impressum"
-                            onClick={previewToast}
+                            onClick={() => navigate("/impressum")}
                             className="text-sm text-[#D2D3C4] hover:text-white transition-colors duration-300"
                         >
                             Impressum
@@ -134,7 +134,7 @@ export const Footer = () => {
                         </span>
                         <button
                             data-testid="footer-link-datenschutz"
-                            onClick={previewToast}
+                            onClick={() => navigate("/datenschutz")}
                             className="text-sm text-[#D2D3C4] hover:text-white transition-colors duration-300"
                         >
                             Datenschutz

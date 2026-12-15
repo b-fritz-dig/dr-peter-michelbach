@@ -37,4 +37,5 @@ Hochwertige, vollständig ausgearbeitete Beispielseite zum Thema „Zahnimplanta
 - P0: Öffnungszeiten nachreichen; Impressum/Datenschutz nach Praxisübernahme
 - P1: Startseite
 - P1: Ratgeber-Bereich (Übersicht + Artikel)
+- 15.12.2026: Rechtsseiten als Entwürfe ergänzt: /impressum (DDG-Angaben, Kontakt, Verantwortlicher, berufsrechtliche Angaben und USt-IdNr. als markierte Felder „folgt“) und /datenschutz (Verantwortlicher, Kontaktformular, Hosting/Logs, externe Links, Betroffenenrechte, Speicherdauer); beide mit Entwurfs-Hinweisbox; Footer-Links Impressum/Datenschutz führen jetzt auf echte Seiten
 - P2: Original-Logo als SVG/PNG mit Transparenz einsetzen (Austausch vorbereitet), Terminbuchung nach Eröffnung

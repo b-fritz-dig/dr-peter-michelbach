@@ -15,6 +15,8 @@ import KinderPage from "@/pages/KinderPage";
 import TeamPage from "@/pages/TeamPage";
 import PraxislaborPage from "@/pages/PraxislaborPage";
 import DigitaleZahnmedizinPage from "@/pages/DigitaleZahnmedizinPage";
+import ImpressumPage from "@/pages/ImpressumPage";
+import DatenschutzPage from "@/pages/DatenschutzPage";
 
 const ScrollManager = () => {
     const { pathname, hash } = useLocation();
@@ -75,6 +77,8 @@ function App() {
                         <Route path="/praxis-team" element={<TeamPage />} />
                         <Route path="/praxislabor" element={<PraxislaborPage />} />
                         <Route path="/digitale-zahnmedizin" element={<DigitaleZahnmedizinPage />} />
+                        <Route path="/impressum" element={<ImpressumPage />} />
+                        <Route path="/datenschutz" element={<DatenschutzPage />} />
                     </Routes>
                 </main>
                 <Footer />
