@@ -1,20 +1,31 @@
 import { useEffect } from "react";
 import Lenis from "lenis";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { Toaster } from "@/components/ui/sonner";
 import { Header } from "@/components/Header";
-import { Hero } from "@/components/Hero";
-import { Marquee } from "@/components/Marquee";
-import { Explainer } from "@/components/Explainer";
-import { Situations } from "@/components/Situations";
-import { Planning } from "@/components/Planning";
-import { BoneGraft } from "@/components/BoneGraft";
-import { DigitalTech } from "@/components/DigitalTech";
-import { Timeline } from "@/components/Timeline";
-import { Costs } from "@/components/Costs";
-import { Faq } from "@/components/Faq";
-import { Testimonials } from "@/components/Testimonials";
-import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
+import ImplantatePage from "@/pages/ImplantatePage";
+import AllOn6Page from "@/pages/AllOn6Page";
+
+const ScrollManager = () => {
+    const { pathname, hash } = useLocation();
+    useEffect(() => {
+        if (hash) {
+            const id = hash.slice(1);
+            const timer = setTimeout(() => {
+                const el = document.getElementById(id);
+                if (!el) return;
+                if (window.__lenis) window.__lenis.scrollTo(el, { offset: -96, duration: 1.2 });
+                else el.scrollIntoView({ behavior: "smooth", block: "start" });
+            }, 150);
+            return () => clearTimeout(timer);
+        }
+        if (window.__lenis) window.__lenis.scrollTo(0, { immediate: true });
+        else window.scrollTo(0, 0);
+        return undefined;
+    }, [pathname, hash]);
+    return null;
+};
 
 function App() {
     useEffect(() => {
@@ -38,25 +49,20 @@ function App() {
     }, []);
 
     return (
-        <div className="min-h-screen bg-white text-[#1C1D1A]">
-            <Header />
-            <main>
-                <Hero />
-                <Marquee />
-                <Explainer />
-                <Situations />
-                <Planning />
-                <BoneGraft />
-                <DigitalTech />
-                <Timeline />
-                <Costs />
-                <Faq />
-                <Testimonials />
-                <Contact />
-            </main>
-            <Footer />
-            <Toaster position="bottom-center" richColors closeButton />
-        </div>
+        <BrowserRouter>
+            <div className="min-h-screen bg-white text-[#1C1D1A]">
+                <ScrollManager />
+                <Header />
+                <main>
+                    <Routes>
+                        <Route path="/" element={<ImplantatePage />} />
+                        <Route path="/all-on-6" element={<AllOn6Page />} />
+                    </Routes>
+                </main>
+                <Footer />
+                <Toaster position="bottom-center" richColors closeButton />
+            </div>
+        </BrowserRouter>
     );
 }
 

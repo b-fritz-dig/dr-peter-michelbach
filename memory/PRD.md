@@ -14,15 +14,18 @@ Hochwertige, vollständig ausgearbeitete Beispielseite zum Thema „Zahnimplanta
 - Assets (Kunden-Originale): Wortmarke (Header), Signet (Footer), Portrait Dr. Michelbach (Hero), Teamfoto Sepia (Praxis)
 - SEO: Titel „Zahnimplantate Großbettlingen | Dr. Michelbach & Team“, Meta-Description, genau eine H1, favicon.svg (Signet angelehnt)
 
-## Umgesetzt (Stand: 16.10.2026)
+## Umgesetzt (Stand: 15.12.2026)
 - Kompletter Seitenaufbau A–K inkl. Breadcrumb, FAQ-Akkordeon (Tastatur via Radix), Patientenstimmen (wortgetreue Auszüge, olivgrüne Sterne auf Weiß), Kontaktbereich mit Vorschau-Hinweis, olivgrüner Footer mit Linkspalten
-- Vorschauziele (All-on-6, Footer-Links, Impressum/Datenschutz) als Toast-Hinweis statt toter Links
+- Vorschauziele (Footer-Links, Impressum/Datenschutz) als Toast-Hinweis statt toter Links
 - Ankündigungsleiste „Design- und Inhaltsprototyp · Praxisübernahme geplant für Januar 2027“
 - Verifiziert: Desktop 1366, Tablet 768, Smartphone 375, Navigation, FAQ, Toasts, mobiles Menü
+- 15.12.2026: All-on-6-Behandlungsseite unter /all-on-6 (eigener Hero mit Mask-Reveal, Konzept-Erklärung mit beschrifteter SVG-Illustration, Eignungs-Situationen, beispielhafter Ablauf, eigenes FAQ, geteilte Abschnitte Kosten/Patientenstimmen/Kontakt, eigener Seitentitel „All-on-6 Großbettlingen | Dr. Michelbach & Team“)
+- 15.12.2026: React-Router eingeführt (/, /all-on-6) mit seitenübergreifender Ankernavigation (Header, Footer, Querverweise); bisherige All-on-6-Vorschau-Links auf der Implantologie-Seite führen jetzt auf die echte Seite
+- Verifiziert: Beide Seiten Desktop/Mobile, FAQ-Interaktion, Querverweise in beide Richtungen, seitenübergreifende Sprungziele (#versorgung, #knochenaufbau)
 
 ## Backlog
-- P0: Fachliche Prüfung der medizinischen Aussagen (v. a. Knochenaufbau mit Eigenblut) durch Dr. Michelbach vor Veröffentlichung
+- P0: Fachliche Prüfung der medizinischen Aussagen (v. a. Knochenaufbau mit Eigenblut, All-on-6) durch Dr. Michelbach vor Veröffentlichung
 - P0: Echte Kontaktdaten, Adresse, Öffnungszeiten, Impressum/Datenschutz nach Praxisübernahme
-- P1: Weitere Behandlungsseiten (All-on-6, PZR, Zahnersatz, Zahnerhalt, Aligner), Startseite
+- P1: Weitere Behandlungsseiten (PZR, Hochwertiger Zahnersatz, Zahnerhalt & Zahnfüllungen, Aligner), Startseite
 - P1: Ratgeber-Bereich, „Für Sie“-Seiten (Kinder & Familien, Angstpatienten)
 - P2: Original-Logo als SVG/PNG mit Transparenz einsetzen (Austausch vorbereitet), Terminbuchung nach Eröffnung

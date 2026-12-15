@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { scrollToId } from "@/lib/scroll";
 
@@ -15,10 +16,20 @@ export const NAV_ITEMS = [
 
 export const Header = () => {
     const [open, setOpen] = useState(false);
+    const navigate = useNavigate();
 
     const go = (target) => {
         setOpen(false);
-        scrollToId(target);
+        if (document.getElementById(target)) {
+            scrollToId(target);
+        } else {
+            navigate(`/#${target}`);
+        }
+    };
+
+    const goHome = () => {
+        setOpen(false);
+        navigate("/");
     };
 
     return (
@@ -31,16 +42,10 @@ export const Header = () => {
             </div>
             <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-[#575834]/10">
                 <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 h-20 sm:h-24 flex items-center justify-between gap-6">
-                    <a
-                        href="#"
+                    <button
                         data-testid="header-logo"
-                        aria-label="Zum Seitenanfang – Dr. Michelbach & Team"
-                        onClick={(e) => {
-                            e.preventDefault();
-                            window.__lenis
-                                ? window.__lenis.scrollTo(0, { duration: 1.2 })
-                                : window.scrollTo({ top: 0, behavior: "smooth" });
-                        }}
+                        aria-label="Zur Implantologie-Startseite – Dr. Michelbach & Team"
+                        onClick={goHome}
                         className="shrink-0"
                     >
                         <img
@@ -48,7 +53,7 @@ export const Header = () => {
                             alt="Dr. Michelbach & Team – Zahnmedizin | Implantologie"
                             className="h-10 sm:h-14 w-auto"
                         />
-                    </a>
+                    </button>
 
                     <nav aria-label="Hauptnavigation" className="hidden lg:flex items-center gap-8">
                         {NAV_ITEMS.map((item) => (
