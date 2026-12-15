@@ -13,7 +13,7 @@ const COLUMNS = [
             { label: "All-on-6", to: "/all-on-6" },
             { label: "Hochwertiger Zahnersatz", to: "/hochwertiger-zahnersatz" },
             { label: "Zahnerhalt & Zahnfüllungen", to: "/zahnerhalt-zahnfuellungen" },
-            { label: "Aligner" },
+            { label: "Aligner", to: "/aligner" },
         ],
     },
     {
