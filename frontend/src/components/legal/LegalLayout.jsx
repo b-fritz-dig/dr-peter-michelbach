@@ -2,7 +2,7 @@ import { useNavigate } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 
-export const LegalLayout = ({ title, children, testid }) => {
+export const LegalLayout = ({ title, children, testid, note }) => {
     const navigate = useNavigate();
 
     return (
@@ -24,8 +24,8 @@ export const LegalLayout = ({ title, children, testid }) => {
                         data-testid={`${testid}-draft-note`}
                         className="mt-6 rounded-xl bg-[#FBF5E6] border border-[#E5CD8E]/70 px-5 py-4 text-sm text-[#52544D] leading-relaxed"
                     >
-                        Entwurf für den Design- und Inhaltsprototyp (Stand: Dezember 2026). Vor Veröffentlichung
-                        müssen diese Angaben vollständig ergänzt und rechtlich geprüft werden.
+                        {note ||
+                            "Entwurf für den Design- und Inhaltsprototyp (Stand: Dezember 2026). Vor Veröffentlichung müssen diese Angaben vollständig ergänzt und rechtlich geprüft werden."}
                     </p>
                 </Reveal>
                 <Reveal delay={0.1}>

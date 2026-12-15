@@ -7,11 +7,15 @@ export default function DatenschutzPage() {
     }, []);
 
     return (
-        <LegalLayout title="Datenschutzerklärung" testid="datenschutz-page">
+        <LegalLayout
+            title="Datenschutzerklärung"
+            testid="datenschutz-page"
+            note="Übernommen aus der bestehenden Datenschutzerklärung von dr-michelbach.de (Stand: November 2026). Die Hinweise zu Hosting, Cookie-Banner und Spamschutz beziehen sich auf die bislang genutzte Plattform und werden an die finale Website angepasst. Vor Veröffentlichung rechtlich prüfen."
+        >
             <div>
                 <h2>1. Verantwortlicher</h2>
                 <p>
-                    Zahnarztpraxis Dr. Michelbach &amp; Team
+                    Praxis Dr. Michelbach &amp; Team
                     <br />
                     Dr. Peter Michelbach
                     <br />
@@ -24,65 +28,87 @@ export default function DatenschutzPage() {
             </div>
 
             <div>
-                <h2>2. Allgemeines zur Datenverarbeitung</h2>
+                <h2>2. Hosting</h2>
                 <p>
-                    Wir nehmen den Schutz Ihrer persönlichen Daten ernst. Diese Website verzichtet bewusst auf
-                    Tracking-Werkzeuge, Analyse-Dienste und Marketing-Cookies. Personenbezogene Daten werden nur
-                    verarbeitet, soweit das für den Betrieb der Website und die Beantwortung Ihrer Anfragen
-                    erforderlich ist.
-                </p>
-            </div>
-
-            <div>
-                <h2>3. Kontaktformular</h2>
-                <p>
-                    Wenn Sie uns über das Kontaktformular schreiben, verarbeiten wir Ihre Angaben (Name,
-                    E-Mail-Adresse, freiwillig Telefonnummer und Ihre Nachricht) ausschließlich zur Beantwortung
-                    Ihrer Anfrage. Ihre Nachricht wird als E-Mail an unsere Praxis übermittelt und dafür
-                    gespeichert.
+                    Diese Website wird gehostet bei Squarespace Ireland Limited, Le Pole House, Ship Street
+                    Great, Dublin 8, Irland. Squarespace verarbeitet die Daten in unserem Auftrag; mit
+                    Squarespace besteht ein Vertrag zur Auftragsverarbeitung gemäß Art. 28 DSGVO.
                 </p>
                 <p className="mt-3">
-                    Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) sowie unser
-                    berechtigtes Interesse an der Beantwortung Ihrer Anfrage (Art. 6 Abs. 1 lit. f DSGVO). Eine
-                    Weitergabe an Dritte erfolgt nicht; für den Versand der Benachrichtigung setzen wir einen
-                    E-Mail-Dienstleister ein. <em>[Dienstleister wird vor Veröffentlichung benannt]</em>
+                    Beim Aufruf der Website werden automatisch Informationen verarbeitet: IP-Adresse, Datum und
+                    Uhrzeit der Anfrage, aufgerufene Seite bzw. Datei und zuvor besuchte Seite (Referrer),
+                    Zugriffsstatus/HTTP-Statuscode und übertragene Datenmenge, Browsertyp, -version und -sprache
+                    sowie das Betriebssystem. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Die Daten werden
+                    gelöscht, sobald sie für diesen Zweck nicht mehr erforderlich sind.
+                </p>
+                <p className="mt-3">
+                    Squarespace kann Daten auch an Server in den USA übermitteln. Squarespace ist unter dem
+                    EU-US Data Privacy Framework zertifiziert; für die Übermittlung liegt damit ein
+                    Angemessenheitsbeschluss der EU-Kommission vor (Art. 45 DSGVO).
                 </p>
             </div>
 
             <div>
-                <h2>4. Hosting und Server-Logdateien</h2>
+                <h2>3. Cookies und Einwilligung</h2>
                 <p>
-                    Beim Aufruf dieser Website verarbeitet der Hosting-Anbieter technisch notwendige Daten (etwa
-                    IP-Adresse, Datum und Uhrzeit des Zugriffs, abgerufene Seite), um die Website
-                    auszuliefern und ihre Sicherheit zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f
-                    DSGVO. <em>[Angaben zum Hosting-Anbieter werden vor Veröffentlichung ergänzt]</em>
+                    Unsere Website verwendet Cookies. Technisch notwendige Cookies setzt Squarespace, um den
+                    Betrieb und die Sicherheit der Website zu gewährleisten und Ihre Cookie-Einstellungen zu
+                    speichern. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG in Verbindung mit Art. 6 Abs. 1 lit.
+                    f DSGVO.
+                </p>
+                <p className="mt-3">
+                    Alle übrigen Cookies und Dienste werden nur mit Ihrer Einwilligung über unser Cookie-Banner
+                    gesetzt bzw. geladen. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft
+                    über die Cookie-Einstellungen am unteren Bildschirmrand widerrufen oder ändern.
                 </p>
             </div>
 
             <div>
-                <h2>5. Externe Links</h2>
+                <h2>4. Kontaktaufnahme</h2>
                 <p>
-                    Unsere Website verlinkt auf Google Maps zur Anfahrt. Beim Anklicken des Links verlassen Sie
-                    unsere Website; ab dann gelten die Datenschutzbestimmungen von Google.
+                    Wenn Sie uns über das Kontaktformular, per E-Mail oder telefonisch kontaktieren,
+                    verarbeiten wir Ihre Angaben (Name, E-Mail-Adresse, Telefonnummer und den Inhalt Ihrer
+                    Nachricht), um Ihre Anfrage zu bearbeiten und Termine mit Ihnen abzustimmen.
+                    Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Ihre Daten werden gelöscht, sobald Ihre
+                    Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungspflichten
+                    entgegenstehen.
                 </p>
             </div>
 
             <div>
-                <h2>6. Ihre Rechte</h2>
+                <h2>5. Spamschutz (Google reCAPTCHA)</h2>
                 <p>
-                    Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung
-                    Ihrer personenbezogenen Daten sowie das Recht auf Datenübertragbarkeit und Widerspruch.
-                    Außerdem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.
-                    Wenden Sie sich dazu gern an uns – die Kontaktdaten finden Sie oben.
+                    Zum Schutz des Kontaktformulars setzen wir Google reCAPTCHA der Google Ireland Limited ein.
+                    Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt darin,
+                    unser Kontaktformular vor Spam und missbräuchlicher Nutzung zu schützen.
                 </p>
             </div>
 
             <div>
-                <h2>7. Speicherdauer</h2>
+                <h2>6. Externe Links</h2>
                 <p>
-                    Personenbezogene Daten aus dem Kontaktformular werden gelöscht, sobald sie für die
-                    Beantwortung Ihrer Anfrage nicht mehr erforderlich sind und keine gesetzlichen
-                    Aufbewahrungspflichten entgegenstehen.
+                    Unsere Website enthält Links zu Google Maps (Anfahrt). Erst wenn Sie einen solchen Link
+                    anklicken, werden Sie auf die Seite des jeweiligen Anbieters weitergeleitet; dort gilt
+                    dessen Datenschutzerklärung.
+                </p>
+            </div>
+
+            <div>
+                <h2>7. Ihre Rechte</h2>
+                <p>
+                    Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung
+                    (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO), Datenübertragbarkeit
+                    (Art. 20 DSGVO), Widerruf erteilter Einwilligungen (Art. 7 Abs. 3 DSGVO) sowie Widerspruch
+                    (Art. 21 DSGVO). Außerdem haben Sie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde
+                    zu beschweren. Wenden Sie sich dazu gern an uns – die Kontaktdaten finden Sie oben.
+                </p>
+            </div>
+
+            <div>
+                <h2>8. Änderungen dieser Datenschutzerklärung</h2>
+                <p>
+                    Wir passen diese Datenschutzerklärung an, wenn sich unsere Website oder die rechtlichen
+                    Vorgaben ändern.
                 </p>
             </div>
         </LegalLayout>
