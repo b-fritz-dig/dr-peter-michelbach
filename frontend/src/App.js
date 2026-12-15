@@ -17,6 +17,8 @@ import PraxislaborPage from "@/pages/PraxislaborPage";
 import DigitaleZahnmedizinPage from "@/pages/DigitaleZahnmedizinPage";
 import ImpressumPage from "@/pages/ImpressumPage";
 import DatenschutzPage from "@/pages/DatenschutzPage";
+import RatgeberPage from "@/pages/RatgeberPage";
+import RatgeberArticlePage from "@/pages/RatgeberArticlePage";
 
 const ScrollManager = () => {
     const { pathname, hash } = useLocation();
@@ -79,6 +81,8 @@ function App() {
                         <Route path="/digitale-zahnmedizin" element={<DigitaleZahnmedizinPage />} />
                         <Route path="/impressum" element={<ImpressumPage />} />
                         <Route path="/datenschutz" element={<DatenschutzPage />} />
+                        <Route path="/ratgeber" element={<RatgeberPage />} />
+                        <Route path="/ratgeber/:slug" element={<RatgeberArticlePage />} />
                     </Routes>
                 </main>
                 <Footer />

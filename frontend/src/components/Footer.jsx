@@ -34,7 +34,7 @@ const COLUMNS = [
     {
         title: "Service",
         links: [
-            { label: "Ratgeber" },
+            { label: "Ratgeber", to: "/ratgeber" },
             { label: "Kontakt & Termin", to: "/#kontakt" },
             { label: "Anfahrt", href: MAPS_URL },
         ],
