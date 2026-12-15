@@ -57,7 +57,7 @@ export const HeroStart = () => {
                     className="text-xs uppercase tracking-[0.22em] font-bold text-[#F0D99E] flex items-center gap-3"
                 >
                     <span aria-hidden="true" className="inline-block w-8 h-[2px] bg-[#F0D99E]" />
-                    Vertraute Praxis – neues Kapitel
+                    Ihre vertraute Praxis in Großbettlingen
                 </motion.p>
 
                 <h1
@@ -88,8 +88,8 @@ export const HeroStart = () => {
                     transition={{ duration: 0.8, delay: 0.68, ease: [0.22, 1, 0.36, 1] }}
                     className="mt-5 text-base sm:text-lg text-[#D2D3C4] leading-relaxed max-w-2xl"
                 >
-                    Ab Januar 2027 übernehmen Dr. Peter Michelbach und sein Team die Praxis am Ulmenweg. Wir
-                    freuen uns auf Sie – vom ersten Check-up bis zur implantologischen Versorgung.
+                    Willkommen bei Dr. Peter Michelbach und seinem Team am Ulmenweg. Wir freuen uns auf Sie –
+                    vom ersten Check-up bis zur implantologischen Versorgung.
                 </motion.p>
 
                 <motion.div

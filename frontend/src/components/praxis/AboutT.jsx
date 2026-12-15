@@ -49,22 +49,22 @@ export const AboutT = () => (
                     <div className="lg:col-span-8">
                         <p className="text-xs uppercase tracking-[0.22em] font-bold text-[#575834] flex items-center gap-3">
                             <span aria-hidden="true" className="inline-block w-8 h-[2px] bg-[#F0D99E]" />
-                            Neustart in Großbettlingen
+                            Ihre Praxis in Großbettlingen
                         </p>
                         <h2 className="mt-4 text-2xl sm:text-3xl font-semibold text-[#575834] tracking-tight leading-snug">
-                            Die Praxisübernahme ist für Januar 2027 geplant
+                            Herzlich willkommen bei Dr. Michelbach &amp; Team
                         </h2>
                         <p className="mt-4 text-[#52544D] leading-relaxed max-w-2xl">
-                            Dr. Michelbach &amp; Team übernehmen die Zahnarztpraxis in Großbettlingen. Diese
-                            Website ist ein Design- und Inhaltsprototyp der künftigen Praxiswebsite – konkrete
-                            Kontaktdaten und Terminmöglichkeiten folgen mit der Eröffnung.
+                            Dr. Michelbach &amp; Team empfangen Sie in der Zahnarztpraxis am Ulmenweg in
+                            Großbettlingen. Termine vereinbaren Sie telefonisch, per E-Mail oder ganz
+                            unkompliziert über unser Kontaktformular.
                         </p>
                     </div>
                     <div className="lg:col-span-4 lg:text-right">
                         <p className="inline-block rounded-2xl bg-[#FBF5E6] border border-[#E5CD8E]/60 px-6 py-5">
-                            <span className="block text-3xl font-light text-[#575834]">Januar 2027</span>
+                            <span className="block text-3xl font-light text-[#575834]">Am Ulmenweg 1</span>
                             <span className="block text-sm text-[#52544D] mt-1">
-                                geplante Praxisübernahme
+                                72663 Großbettlingen
                             </span>
                         </p>
                     </div>

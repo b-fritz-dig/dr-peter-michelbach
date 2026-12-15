@@ -25,7 +25,7 @@ export const LegalLayout = ({ title, children, testid, note }) => {
                         className="mt-6 rounded-xl bg-[#FBF5E6] border border-[#E5CD8E]/70 px-5 py-4 text-sm text-[#52544D] leading-relaxed"
                     >
                         {note ||
-                            "Entwurf für den Design- und Inhaltsprototyp (Stand: Dezember 2026). Vor Veröffentlichung müssen diese Angaben vollständig ergänzt und rechtlich geprüft werden."}
+                            "Hinweis: Bitte prüfen Sie diese Angaben vor Veröffentlichung rechtlich und ergänzen Sie fehlende Pflichtangaben."}
                     </p>
                 </Reveal>
                 <Reveal delay={0.1}>

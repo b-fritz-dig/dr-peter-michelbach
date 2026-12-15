@@ -72,12 +72,6 @@ export const Header = () => {
 
     return (
         <>
-            <div
-                data-testid="prototype-notice-bar"
-                className="bg-[#FBF5E6] text-[#575834] text-center text-xs sm:text-sm font-semibold tracking-wide px-4 py-2 border-b border-[#E5CD8E]/60"
-            >
-                Design- und Inhaltsprototyp · Praxisübernahme in Großbettlingen geplant für Januar 2027
-            </div>
             <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-[#575834]/10">
                 <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 h-20 sm:h-24 flex items-center justify-between gap-6">
                     <button

@@ -91,8 +91,7 @@ export const HeroT = () => {
                             className="mt-5 text-base sm:text-lg text-[#52544D] leading-relaxed max-w-xl"
                         >
                             Hinter unserer Praxis stehen Menschen, die Zahnmedizin mit Ruhe und Sorgfalt
-                            verbinden. Ab Januar 2027 übernimmt Dr. Peter Michelbach die Praxis in
-                            Großbettlingen – mit einem Team, das Sie vom ersten Besuch an persönlich begleitet.
+                            verbinden – ein Team, das Sie vom ersten Besuch an persönlich begleitet.
                         </motion.p>
 
                         <motion.div

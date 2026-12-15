@@ -5,8 +5,7 @@ import { Reveal } from "@/components/Reveal";
 
 export const previewToast = () =>
     toast.info("Vorschauziel", {
-        description:
-            "Diese Seite ist im Prototyp gekennzeichnet und befindet sich derzeit in Planung.",
+        description: "Dieser Bereich befindet sich derzeit in Vorbereitung.",
     });
 
 const SITUATIONS = [

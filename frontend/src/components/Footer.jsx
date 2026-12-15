@@ -156,7 +156,7 @@ export const Footer = () => {
                         </button>
                     </div>
                     <p className="text-xs text-[#D2D3C4]/80">
-                        Design-Prototyp · © 2026 Dr. Michelbach &amp; Team
+                        © 2026 Dr. Michelbach &amp; Team
                     </p>
                 </div>
             </div>

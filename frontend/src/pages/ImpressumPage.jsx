@@ -63,9 +63,7 @@ export default function ImpressumPage() {
             <div>
                 <h2>Hinweis zur Website</h2>
                 <p>
-                    Diese Website befindet sich derzeit im Aufbau. Die Praxisübernahme in Großbettlingen ist für
-                    Januar 2027 geplant. Inhalte, Darstellungen und Angaben werden vor Veröffentlichung
-                    abschließend geprüft.
+                    Inhalte, Darstellungen und Angaben werden vor Veröffentlichung abschließend geprüft.
                 </p>
             </div>
         </LegalLayout>

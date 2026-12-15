@@ -106,7 +106,7 @@ export const Contact = () => {
                                     </li>
                                     <li className="flex items-start gap-3">
                                         <CalendarClock className="w-5 h-5 mt-0.5 shrink-0 text-[#F0D99E]" aria-hidden="true" />
-                                        <span>Praxisübernahme geplant für Januar 2027 – wir freuen uns auf Sie.</span>
+                                        <span>Wir freuen uns auf Sie – vereinbaren Sie ganz unkompliziert Ihren Termin.</span>
                                     </li>
                                 </ul>
                             </div>
