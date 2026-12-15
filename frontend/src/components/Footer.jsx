@@ -82,6 +82,19 @@ export const Footer = () => {
                                 praxis@dr-michelbach.de
                             </a>
                         </p>
+                        <div data-testid="footer-opening-hours" className="mt-5 text-sm">
+                            <p className="font-semibold text-white">
+                                Öffnungszeiten{" "}
+                                <span className="font-normal italic text-[#D2D3C4]/70">(Platzhalter)</span>
+                            </p>
+                            <p className="mt-1.5 text-[#D2D3C4] leading-relaxed">
+                                Mo, Di, Do: 08:00–18:00 Uhr
+                                <br />
+                                Mi, Fr: 08:00–13:00 Uhr
+                                <br />
+                                Sa, So &amp; Feiertage: geschlossen
+                            </p>
+                        </div>
                     </div>
                 </div>
 

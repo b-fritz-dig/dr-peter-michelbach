@@ -54,7 +54,7 @@ export const HeroA = () => {
                             className="text-xs uppercase tracking-[0.22em] font-bold text-[#575834] flex items-center gap-3"
                         >
                             <span aria-hidden="true" className="inline-block w-8 h-[2px] bg-[#F0D99E]" />
-                            Zahnkorrektur in Großbettlingen
+                            Zähne begradigen mit transparenten Schienen
                         </motion.p>
 
                         <h1

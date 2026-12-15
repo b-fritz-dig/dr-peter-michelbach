@@ -59,7 +59,7 @@ export const Hero = () => {
                             className="text-xs uppercase tracking-[0.22em] font-bold text-[#575834] flex items-center gap-3"
                         >
                             <span aria-hidden="true" className="inline-block w-8 h-[2px] bg-[#F0D99E]" />
-                            Implantologie in Großbettlingen
+                            Wie lässt sich meine Zahnlücke schließen?
                         </motion.p>
 
                         <h1
