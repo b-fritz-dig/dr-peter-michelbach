@@ -53,48 +53,50 @@ export const Footer = () => {
     return (
         <footer data-testid="footer" className="bg-[#575834] text-white">
             <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 pt-16 lg:pt-24 pb-10">
-                <div className="flex items-center gap-5">
-                    <img
-                        src={SIGNET_URL}
-                        alt="Signet Dr. Michelbach & Team"
-                        data-testid="footer-logo-signet"
-                        className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover"
-                    />
-                    <div>
-                        <p className="font-bold tracking-[0.18em] text-sm sm:text-base uppercase">
-                            Dr. Michelbach &amp; Team
-                        </p>
-                        <p className="text-[#F0D99E] text-xs sm:text-sm tracking-[0.28em] mt-1 uppercase">
-                            Zahnmedizin | Implantologie
-                        </p>
-                        <p className="text-[#D2D3C4] text-sm mt-1.5">
-                            Ulmenweg 1 · 72663 Großbettlingen
-                        </p>
-                        <p className="text-[#D2D3C4] text-sm mt-1">
-                            <a href="tel:+497022473790" className="hover:text-white transition-colors duration-300">
-                                07022 47 379
-                            </a>
-                            {" · "}
-                            <a
-                                href="mailto:praxis@dr-michelbach.de"
-                                className="hover:text-white transition-colors duration-300"
-                            >
-                                praxis@dr-michelbach.de
-                            </a>
-                        </p>
-                        <div data-testid="footer-opening-hours" className="mt-5 text-sm">
-                            <p className="font-semibold text-white">
-                                Öffnungszeiten{" "}
-                                <span className="font-normal italic text-[#D2D3C4]/70">(Platzhalter)</span>
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-10 md:gap-12">
+                    <div className="flex items-center gap-5">
+                        <img
+                            src={SIGNET_URL}
+                            alt="Signet Dr. Michelbach & Team"
+                            data-testid="footer-logo-signet"
+                            className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl object-cover"
+                        />
+                        <div>
+                            <p className="font-bold tracking-[0.18em] text-sm sm:text-base uppercase">
+                                Dr. Michelbach &amp; Team
                             </p>
-                            <p className="mt-1.5 text-[#D2D3C4] leading-relaxed">
-                                Mo, Di, Do: 08:00–18:00 Uhr
-                                <br />
-                                Mi, Fr: 08:00–13:00 Uhr
-                                <br />
-                                Sa, So &amp; Feiertage: geschlossen
+                            <p className="text-[#F0D99E] text-xs sm:text-sm tracking-[0.28em] mt-1 uppercase">
+                                Zahnmedizin | Implantologie
+                            </p>
+                            <p className="text-[#D2D3C4] text-sm mt-1.5">
+                                Ulmenweg 1 · 72663 Großbettlingen
+                            </p>
+                            <p className="text-[#D2D3C4] text-sm mt-1">
+                                <a href="tel:+497022473790" className="hover:text-white transition-colors duration-300">
+                                    07022 47 379
+                                </a>
+                                {" · "}
+                                <a
+                                    href="mailto:praxis@dr-michelbach.de"
+                                    className="hover:text-white transition-colors duration-300"
+                                >
+                                    praxis@dr-michelbach.de
+                                </a>
                             </p>
                         </div>
+                    </div>
+                    <div data-testid="footer-opening-hours" className="text-sm md:text-right md:pt-1">
+                        <p className="font-semibold text-white">
+                            Öffnungszeiten{" "}
+                            <span className="font-normal italic text-[#D2D3C4]/70">(Platzhalter)</span>
+                        </p>
+                        <p className="mt-1.5 text-[#D2D3C4] leading-relaxed">
+                            Mo, Di, Do: 08:00–18:00 Uhr
+                            <br />
+                            Mi, Fr: 08:00–13:00 Uhr
+                            <br />
+                            Sa, So &amp; Feiertage: geschlossen
+                        </p>
                     </div>
                 </div>
 
