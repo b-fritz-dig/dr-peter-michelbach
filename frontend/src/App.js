@@ -11,6 +11,7 @@ import PzrPage from "@/pages/PzrPage";
 import ZahnerhaltPage from "@/pages/ZahnerhaltPage";
 import AlignerPage from "@/pages/AlignerPage";
 import AngstpatientenPage from "@/pages/AngstpatientenPage";
+import KinderPage from "@/pages/KinderPage";
 
 const ScrollManager = () => {
     const { pathname, hash } = useLocation();
@@ -67,6 +68,7 @@ function App() {
                         <Route path="/zahnerhalt-zahnfuellungen" element={<ZahnerhaltPage />} />
                         <Route path="/aligner" element={<AlignerPage />} />
                         <Route path="/angstpatienten" element={<AngstpatientenPage />} />
+                        <Route path="/kinder-familien" element={<KinderPage />} />
                     </Routes>
                 </main>
                 <Footer />

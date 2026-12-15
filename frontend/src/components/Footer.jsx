@@ -18,7 +18,7 @@ const COLUMNS = [
     },
     {
         title: "Für Sie",
-        links: [{ label: "Kinder & Familien" }, { label: "Angstpatienten", to: "/angstpatienten" }],
+        links: [{ label: "Kinder & Familien", to: "/kinder-familien" }, { label: "Angstpatienten", to: "/angstpatienten" }],
     },
     {
         title: "Unsere Praxis",

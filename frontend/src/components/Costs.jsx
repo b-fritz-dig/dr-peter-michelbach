@@ -14,10 +14,9 @@ export const Costs = () => (
                         Kosten und Beratung
                     </h2>
                     <p className="mt-5 text-[#52544D] leading-relaxed">
-                        Was eine Implantatversorgung umfasst und kostet, lässt sich pauschal nicht sagen: Beides
+                        Was eine Behandlung umfasst und kostet, lässt sich pauschal nicht sagen: Beides
                         hängt von Ihrer individuellen Ausgangssituation und der gewählten Versorgung ab – etwa
-                        von der Anzahl der Implantate, der Art des Zahnersatzes und möglichen vorbereitenden
-                        Behandlungen.
+                        von Art und Umfang der Behandlung und möglichen vorbereitenden Maßnahmen.
                     </p>
                     <p className="mt-4 text-[#52544D] leading-relaxed">
                         Nach Befund und Planung erhalten Sie deshalb einen persönlichen Behandlungs- und
