@@ -4,6 +4,9 @@ import { previewToast } from "@/components/Situations";
 const SIGNET_URL =
     "https://customer-assets-0z36b82j.emergentagent.net/job_7d42be1c-d67c-41be-aaaa-d8bde8d43ae9/artifacts/66444551c654dab1_SignetDrMichelbachFarbe.jpg";
 
+const MAPS_URL =
+    "https://www.google.com/maps/search/?api=1&query=Ulmenweg%201%2C%2072663%20Gro%C3%9Fbettlingen";
+
 const COLUMNS = [
     {
         title: "Behandlungen",
@@ -30,7 +33,11 @@ const COLUMNS = [
     },
     {
         title: "Service",
-        links: [{ label: "Ratgeber" }, { label: "Kontakt & Termin" }, { label: "Anfahrt" }],
+        links: [
+            { label: "Ratgeber" },
+            { label: "Kontakt & Termin", to: "/#kontakt" },
+            { label: "Anfahrt", href: MAPS_URL },
+        ],
     },
 ];
 
@@ -60,7 +67,21 @@ export const Footer = () => {
                         <p className="text-[#F0D99E] text-xs sm:text-sm tracking-[0.28em] mt-1 uppercase">
                             Zahnmedizin | Implantologie
                         </p>
-                        <p className="text-[#D2D3C4] text-sm mt-1.5">Großbettlingen</p>
+                        <p className="text-[#D2D3C4] text-sm mt-1.5">
+                            Ulmenweg 1 · 72663 Großbettlingen
+                        </p>
+                        <p className="text-[#D2D3C4] text-sm mt-1">
+                            <a href="tel:+497022473790" className="hover:text-white transition-colors duration-300">
+                                07022 47 379
+                            </a>
+                            {" · "}
+                            <a
+                                href="mailto:praxis@dr-michelbach.de"
+                                className="hover:text-white transition-colors duration-300"
+                            >
+                                praxis@dr-michelbach.de
+                            </a>
+                        </p>
                     </div>
                 </div>
 
@@ -73,13 +94,25 @@ export const Footer = () => {
                             <ul className="mt-5 space-y-3">
                                 {col.links.map((link) => (
                                     <li key={link.label}>
-                                        <button
-                                            data-testid={`footer-link-${slugify(link.label)}`}
-                                            onClick={() => (link.to ? navigate(link.to) : previewToast())}
-                                            className="text-left text-[#D2D3C4] hover:text-white transition-colors duration-300 text-[0.95rem] leading-relaxed"
-                                        >
-                                            {link.label}
-                                        </button>
+                                        {link.href ? (
+                                            <a
+                                                data-testid={`footer-link-${slugify(link.label)}`}
+                                                href={link.href}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="inline-block text-left text-[#D2D3C4] hover:text-white transition-colors duration-300 text-[0.95rem] leading-relaxed"
+                                            >
+                                                {link.label}
+                                            </a>
+                                        ) : (
+                                            <button
+                                                data-testid={`footer-link-${slugify(link.label)}`}
+                                                onClick={() => (link.to ? navigate(link.to) : previewToast())}
+                                                className="text-left text-[#D2D3C4] hover:text-white transition-colors duration-300 text-[0.95rem] leading-relaxed"
+                                            >
+                                                {link.label}
+                                            </button>
+                                        )}
                                     </li>
                                 ))}
                             </ul>

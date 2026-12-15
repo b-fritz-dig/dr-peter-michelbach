@@ -30,10 +30,11 @@ Hochwertige, vollständig ausgearbeitete Beispielseite zum Thema „Zahnimplanta
 - 15.12.2026: Seite „Kinder & Familien“ unter /kinder-familien (Hero mit Teamfoto, drei Grundsätze, drei Begleitungsfelder mit Querverweisen zu PZR/Angstpatienten, 5-Schritte-Ablauf erster Besuch, eigenes FAQ mit Querverweisen, eigener Seitentitel); Footer-Link aktiviert – Bereich „Für Sie“ vollständig
 - 15.12.2026: Geteilter Kosten-Abschnitt von „Implantatversorgung“ auf behandlungsneutralen Text verallgemeinert (gilt jetzt auf allen Seiten korrekt)
 - 15.12.2026: Drei Praxis-Seiten ergänzt: „Dr. Michelbach & Team“ (/praxis-team: Werte, Team, Januar-2027-Banner, Patientenstimmen), „Praxislabor & Partnerlabore“ (/praxislabor: drei Vorteile, Anwendungsfelder mit Querverweisen, FAQ) und „Digitale Zahnmedizin“ (/digitale-zahnmedizin: 3D-Bildgebung/Scanner/Planung ehrlich eingeordnet, FAQ ohne Technik-Versprechen); Footer-Spalte „Unsere Praxis“ und Header-Navigation führen jetzt auf echte Seiten
+- 15.12.2026: Echte Praxisdaten eingepflegt (Ulmenweg 1, 72663 Großbettlingen · 07022 47 379 · praxis@dr-michelbach.de · Anfahrt via Google Maps) im Kontaktbereich und Footer; funktionsfähiges Kontaktformular (POST /api/contact: Validierung, Rate-Limit 3/10 min, Speicherung in MongoDB, E-Mail an praxis@dr-michelbach.de via Emergent Managed Email, Erfolgs-/Fehlerzustände, 24h-Rückmeldungstext); Öffnungszeiten NICHT geliefert – bewusst weggelassen
 
 ## Backlog
 - P0: Fachliche Prüfung der medizinischen Aussagen (v. a. Knochenaufbau mit Eigenblut, All-on-6) durch Dr. Michelbach vor Veröffentlichung
-- P0: Echte Kontaktdaten, Adresse, Öffnungszeiten, Impressum/Datenschutz nach Praxisübernahme
+- P0: Öffnungszeiten nachreichen; Impressum/Datenschutz nach Praxisübernahme
 - P1: Startseite
 - P1: Ratgeber-Bereich (Übersicht + Artikel)
 - P2: Original-Logo als SVG/PNG mit Transparenz einsetzen (Austausch vorbereitet), Terminbuchung nach Eröffnung
