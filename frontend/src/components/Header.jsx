@@ -8,7 +8,7 @@ const LOGO_URL =
 
 export const NAV_ITEMS = [
     { label: "Behandlungen", target: "versorgung", testid: "nav-behandlungen" },
-    { label: "Für Sie", target: "stimmen", testid: "nav-fuer-sie" },
+    { label: "Für Sie", to: "/angstpatienten", testid: "nav-fuer-sie" },
     { label: "Unsere Praxis", target: "praxis", testid: "nav-unsere-praxis" },
     { label: "Ratgeber", target: "faq", testid: "nav-ratgeber" },
     { label: "Kontakt", target: "kontakt", testid: "nav-kontakt" },
@@ -18,12 +18,14 @@ export const Header = () => {
     const [open, setOpen] = useState(false);
     const navigate = useNavigate();
 
-    const go = (target) => {
+    const go = (item) => {
         setOpen(false);
-        if (document.getElementById(target)) {
-            scrollToId(target);
+        if (item.to) {
+            navigate(item.to);
+        } else if (document.getElementById(item.target)) {
+            scrollToId(item.target);
         } else {
-            navigate(`/#${target}`);
+            navigate(`/#${item.target}`);
         }
     };
 
@@ -60,7 +62,7 @@ export const Header = () => {
                             <button
                                 key={item.testid}
                                 data-testid={item.testid}
-                                onClick={() => go(item.target)}
+                                onClick={() => go(item)}
                                 className="text-[#575834] font-semibold text-[0.95rem] tracking-wide hover:text-[#444528] transition-colors duration-300 relative after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[#F0D99E] after:transition-[width] after:duration-300 hover:after:w-full"
                             >
                                 {item.label}
@@ -71,7 +73,7 @@ export const Header = () => {
                     <div className="flex items-center gap-3">
                         <button
                             data-testid="cta-header-beratung"
-                            onClick={() => go("kontakt")}
+                            onClick={() => go({ target: "kontakt" })}
                             className="hidden sm:inline-flex items-center rounded-full bg-[#575834] text-white font-semibold text-[0.95rem] px-6 py-3 hover:bg-[#444528] transition-colors duration-300"
                         >
                             Beratung anfragen
@@ -100,7 +102,7 @@ export const Header = () => {
                                 <button
                                     key={item.testid}
                                     data-testid={`${item.testid}-mobile`}
-                                    onClick={() => go(item.target)}
+                                    onClick={() => go(item)}
                                     className="text-left text-[#575834] font-semibold text-lg py-3.5 border-b border-[#575834]/10 last:border-0"
                                 >
                                     {item.label}
@@ -108,7 +110,7 @@ export const Header = () => {
                             ))}
                             <button
                                 data-testid="cta-header-beratung-mobile"
-                                onClick={() => go("kontakt")}
+                                onClick={() => go({ target: "kontakt" })}
                                 className="mt-4 mb-2 inline-flex justify-center items-center rounded-full bg-[#575834] text-white font-semibold px-6 py-3.5"
                             >
                                 Beratung anfragen

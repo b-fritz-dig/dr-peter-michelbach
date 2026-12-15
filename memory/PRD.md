@@ -26,10 +26,11 @@ Hochwertige, vollständig ausgearbeitete Beispielseite zum Thema „Zahnimplanta
 - 15.12.2026: Seite „Professionelle Zahnreinigung“ unter /professionelle-zahnreinigung (Hero mit Mask-Reveal, PZR-Erklärung, drei Gründe mit Querverweisen zu Implantologie/Zahnersatz, 5-Schritte-Ablauf, eigenes FAQ, eigener Seitentitel); Footer-Link aktiviert
 - 15.12.2026: Seite „Zahnerhalt & Zahnfüllungen“ unter /zahnerhalt-zahnfuellungen (Hero mit Mask-Reveal und Portrait, drei Grundsätze des Zahnerhalts, drei Themenfelder mit Querverweisen zu Zahnersatz/Implantologie/PZR, 5-Schritte-Ablauf Füllungsbehandlung, eigenes FAQ, eigener Seitentitel); Footer-Link aktiviert
 - 15.12.2026: Seite „Aligner“ unter /aligner (Hero mit Mask-Reveal, Aligner-Erklärung, drei Eignungsfelder inkl. ehrlicher Grenzen mit Querverweis zur digitalen Planung, 5-Schritte-Ablauf, eigenes FAQ, eigener Seitentitel); Footer-Link aktiviert – alle sechs geplanten Behandlungsseiten sind jetzt verlinkt
+- 15.12.2026: „Für Sie“-Seite „Angstpatienten“ unter /angstpatienten (Hero mit Teamfoto, drei Grundsätze, drei Bausteine, hervorgehobene Patientenstimme Andreas Krauß als „Auszug“ mit 5 Sternen, 5-Schritte-Weg, eigenes FAQ, eigener Seitentitel); Header-Navigation „Für Sie“ und Footer-Link führen jetzt auf die echte Seite
 
 ## Backlog
 - P0: Fachliche Prüfung der medizinischen Aussagen (v. a. Knochenaufbau mit Eigenblut, All-on-6) durch Dr. Michelbach vor Veröffentlichung
 - P0: Echte Kontaktdaten, Adresse, Öffnungszeiten, Impressum/Datenschutz nach Praxisübernahme
 - P1: Startseite
-- P1: Ratgeber-Bereich, „Für Sie“-Seiten (Kinder & Familien, Angstpatienten)
+- P1: Ratgeber-Bereich, „Für Sie“-Seite Kinder & Familien, Praxis-Seiten (Team, Praxislabor, Digitale Zahnmedizin)
 - P2: Original-Logo als SVG/PNG mit Transparenz einsetzen (Austausch vorbereitet), Terminbuchung nach Eröffnung
