@@ -13,7 +13,7 @@ const TOPICS = [
         nr: "02",
         testid: "topic-erhalt",
         title: "Zahnerhalt vor Zahnersatz",
-        text: "Bevor ein Zahn aufgegeben wird, prüfen wir die Möglichkeiten des Erhalts gründlich. Ist ein Erhalt nicht mehr sinnvoll, beraten wir Sie ehrlich zu den Alternativen – von der Krone bis zum Implantat.",
+        text: "Wir behandeln so schonend wie möglich und prüfen zuerst, ob eine Füllung ausreicht. Braucht der Zahn mehr Stabilität, empfehlen wir weitergehende Maßnahmen – etwa eine Teilkrone oder Krone.",
         links: [
             { label: "Mehr zu Zahnersatz", to: "/hochwertiger-zahnersatz", testid: "linke-zahnersatz" },
             { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate", testid: "linke-implantologie" },
