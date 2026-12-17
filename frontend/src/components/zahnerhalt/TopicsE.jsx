@@ -13,7 +13,7 @@ const TOPICS = [
         nr: "02",
         testid: "topic-erhalt",
         title: "Zahnerhalt vor Zahnersatz",
-        text: "Wir behandeln so schonend wie möglich und prüfen zuerst, ob eine Füllung ausreicht. Braucht der Zahn mehr Stabilität, empfehlen wir weitergehende Maßnahmen – etwa eine Teilkrone oder Krone.",
+        text: "Wir behandeln so schonend wie möglich und prüfen zuerst, ob eine Füllung ausreicht. Braucht der Zahn mehr Stabilität, empfehlen wir bei medizinischem Bedarf eine Krone. Lässt sich der Zahn nicht sinnvoll erhalten, besprechen wir mit Ihnen, wie sich die Lücke schließen lässt – etwa mit einer Brücke oder einem Implantat.",
         links: [
             { label: "Mehr zu Zahnersatz", to: "/hochwertiger-zahnersatz", testid: "linke-zahnersatz" },
             { label: "Mehr zu Zahnimplantaten", to: "/zahnimplantate", testid: "linke-implantologie" },
